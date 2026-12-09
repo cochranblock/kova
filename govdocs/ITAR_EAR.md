@@ -56,7 +56,7 @@ All cryptographic code is implemented by third-party open-source Rust crates sou
 
 Under License Exception TSU, kova can be exported to most destinations without a license. However, TSU does **not** authorize export to:
 
-- Embargoed countries (currently: Cuba, Iran, North Korea, Syria, and the Crimea/Donetsk/Luhansk regions of Ukraine)
+- Embargoed countries (currently: Cuba, Iran, North Korea, and the Crimea/Donetsk/Luhansk regions of Ukraine)
 - Denied persons or entities on the BIS Entity List
 - Persons or entities on the SDN (Specially Designated Nationals) list
 
